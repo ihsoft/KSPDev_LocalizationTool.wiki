@@ -1,1 +1,2 @@
-KSPDev: Localization Tools. Author: igor.zavoychinskiy@gmail.com
+KSPDev: Localization Tool.
+Author: igor.zavoychinskiy@gmail.com
