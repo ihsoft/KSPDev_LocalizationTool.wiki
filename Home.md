@@ -10,3 +10,15 @@ In short, the tool can do the following:
 Depending on what you are going to do, see the respective chapter:
 * If you’re a mod developer, who adds localization support to a mod which never supported it, you may want reading chapter [Localization tool for mod developers](wiki/Localization-tool-for-mod-developers).
 * If you’re a community translator, who adds a new language to a mod which supports the localization, you may want reading chapter Localization tool for community translators.
+
+# Installation and usage
+
+To install the mod get the latest version from the [releases page](../releases). Extract the release archive into the `GameData` folder so that the mod's `dll` is located at path:
+```
+Kerbal Space Program/GameData/KSPDev/LocalizationTool/KSPDev_LocalizationTool.dll 
+```
+
+The tool's UI by default is activated by `Alt+F8` key combination. You can change it vie the config file which is located at:
+```
+Kerbal Space Program/GameData/KSPDev/LocalizationTool/PluginData/settings.cfg 
+```
