@@ -17,4 +17,4 @@ In order to perform an action you need to select the content. Depending on the c
 
 ![Content selected](https://i.imgur.com/DYFuaqy.png)
 
-It's very unlikely that you need all the functionality of the tool. Read [the manual](../wiki/Home#what-to-read) to figure out what you need and how to use the tool in that purpose.
+It's very unlikely that you need all the functionality of the tool. Read [the manual](Home#what-to-read) to figure out what you need and how to use the tool in that purpose.
