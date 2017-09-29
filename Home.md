@@ -15,7 +15,7 @@ Depending on what you are going to do, see the respective chapter:
 
 # Installation and usage
 
-To install the mod get the latest version from the [releases page](../releases). Extract the release archive into the `GameData` folder so that the mod's `dll` is located in path:
+To install the mod, get the latest version from the [releases page](../releases). Extract the release archive into the `GameData` folder so that the mod's `dll` is located in path:
 ```
 Kerbal Space Program/GameData/KSPDev/LocalizationTool/KSPDev_LocalizationTool.dll 
 ```
