@@ -16,7 +16,11 @@ Select the parts content and click the "Export strings" button:
 
 ![Extract part strings screen](https://i.imgur.com/pWeZxbP.png)
 
-The exported config file will be stored in the `Kerbal Space Program/GameData/KSPDev/LocalizationTool/PluginData` folder. The exact name of the exported file depends on the selection. The tool tries to give a meaningful name. If there was one assembly selected as well, then the exported file name will be prefixed with this assembly name. Otherwise, it will be just `settings.cfg`.
+The exported config file will be stored in the folder:
+```
+Kerbal Space Program/GameData/KSPDev/LocalizationTool/PluginData
+```
+The exact name of the exported file depends on the selection. The tool tries to give a meaningful name. If there was one assembly selected as well, then the exported file name will be prefixed with this assembly name. Otherwise, it will be just `settings.cfg`.
 
 Usually, the parts and the assemblies strings are stored in the same file. So for the best result select the parts together with the assemblies that contains the related parts modules.
 
