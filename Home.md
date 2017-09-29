@@ -20,7 +20,7 @@ To install the mod, get the latest version from the [releases page](../releases)
 Kerbal Space Program/GameData/KSPDev/LocalizationTool/KSPDev_LocalizationTool.dll 
 ```
 
-The tool's UI by default is activated by `Alt+F8` key combination. You can change it vie the config file which is located at:
+The tool's UI by default is activated by the `Alt+F8` key combination. You can change it via the config file which is located at:
 ```
 Kerbal Space Program/GameData/KSPDev/LocalizationTool/PluginData/settings.cfg 
 ```
