@@ -10,7 +10,7 @@ Once the minimum filter is supplied, and there is a content found, it will be pr
 
 The tool can recognize three types of the content:
 * The part definitions (configs).
-* The C# plug-in assemblies. By default only the assemblies that define part modules are shown, but you may request to show any assembly found by selecting "Show assemblies with no modules" option.
+* The C# plug-in assemblies. By default only the assemblies that define the part modules are shown, but you may request to show any assembly found by selecting the "Show assemblies with no modules" option.
 * The localization files for the _currently selected locale_ in the game. If the mod has multiple files for the different languages, the tool will only show one file that matches to the current game language.
 
 In order to perform an action you need to select the content. Depending on the content selected, the different actions will become available:
