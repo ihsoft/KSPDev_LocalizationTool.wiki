@@ -18,7 +18,7 @@ Select the parts content and click the "Export strings" button:
 
 The exported config file will be stored in the folder:
 ```
-Kerbal Space Program/GameData/KSPDev/LocalizationTool/PluginData
+Kerbal Space Program/GameData/KSPDev/LocalizationTool/PluginData/Lang
 ```
 The exact name of the exported file depends on the selection. The tool tries to give a meaningful name. If there was one assembly selected as well, then the exported file name will be prefixed with this assembly name. Otherwise, it will be just `settings.cfg`.
 
@@ -26,3 +26,42 @@ Usually, the parts and the assemblies strings are stored in the same file. So fo
 
 _NOTE_. If there was an existing file with the same name, it will be silently overwritten.
 
+# Make the localized parts
+
+The localized part configs refer the tags instead of the real strings. It's expected that the tags are mentioned in the localization file for the selected game locale. The game introduces an informal format of how the localization tags should be referred. E.g.
+```
+PART
+{
+  title = #KIS_beer_Part_title //#KIS_beer_Part_title = Bub's Beer
+}
+```
+
+The comment to the right of the localized string gives the context. The tool recognizes this format and, when detected, uses the default string from the comment when no localized content was found for the tag. Also, the tool will export the configs following this format.
+
+![Export part configs action](https://i.imgur.com/maJDE1C.png)
+
+The resulted configs will be saved into the folder:
+```
+Kerbal Space Program/GameData/KSPDev/LocalizationTool/PluginData/Parts
+```
+
+Each file will be named after its part. And the content of the file will be modified so that the localizable fields are referring the tag, instead of the the actual text. E.g. if the source part config was:
+```
+PART
+{
+  title = Bub's Beer
+}
+```
+Then the exported result will be:
+```
+PART
+{
+  title = #KIS_beer_Part_title //#KIS_beer_Part_title = Bub's Beer
+}
+```
+
+The tool generates the tag name basing on the part and the field names. The following fields are get localized:
+* The part's title: _title_.
+* The part's description: _description_.
+* The part's manufacturer name: _manufacturer_.
+* The part's tags: _tags_. Be careful modifying this localization. The game won't understand the _tags_ value if it's partially localized. E.g. `tags = tag1 tag2 #myLoctag`.
