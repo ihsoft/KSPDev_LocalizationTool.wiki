@@ -1,4 +1,4 @@
-When a mod a needs to support the localization feature, the following typical steps are needed:
+When a mod needs to support the localization feature, the following typical steps are needed:
 1. Extract the localizable strings from the part configs.
 2. Update the part configs so that they use the localization tags instead of the hard coded strings.
 3. Extract the strings used in the part’s context menu: events and fields. As well as the names of the part actions.
