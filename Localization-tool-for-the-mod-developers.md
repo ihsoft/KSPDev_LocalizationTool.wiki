@@ -30,10 +30,10 @@ The language settings in the file will match the current game language settings.
 ```
 Localization
 {
-	ru
-	{
-		// strings....
-	}
+  ru
+  {
+    // strings....
+  }
 }
 ```
 
