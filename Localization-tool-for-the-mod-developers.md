@@ -85,7 +85,7 @@ The tool can always find and extract the GUI strings for the part events, action
 
 In order to export these strings, just select the assemblies in the content window. Often, there is a set of parts that are provided by the same mod. In this case it makes sense to select the related parts as well to have all the strings to be stored in the same file (see [Extracting strings from the part configs](#extracting-strings-from-the-part-configs)).
 
-![Export strings from the assemblies](https://i.imgur.com/490AdKu.png)
+![Export strings from the assemblies](../raw/master/WikiImages/ExportAssemblyStringsAction.png)
 
 In case of the assembly doesn't provide any part modules, it may not be shown by default in the content window. try selecting the "Show assemblies with no modules" to reveal the system libraries. Be ready to see the unrelated stuff in this case.
 
@@ -93,6 +93,6 @@ The resulted localization file is stored in the same way as it happens for the p
 
 Remember, that you can export the strings for the parts and the assembly(-ies) at the same time:
 
-![Export part and assembly strings](https://i.imgur.com/sHKBPqN.png)
+![Export part and assembly strings](../raw/master/WikiImages/ExportAssemblyAndPartStringsAction.png)
 
 In this case all the strings will be saved in just one file, and it will be named after the selected assembly.
