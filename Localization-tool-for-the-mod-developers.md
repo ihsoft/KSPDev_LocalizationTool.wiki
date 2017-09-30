@@ -69,7 +69,7 @@ Then the exported result will be:
 ```
 PART
 {
-  title = #KIS_beer_Part_title //#KIS_beer_Part_title = Bub's Beer
+  title = #KIS_beer_Part_title // #KIS_beer_Part_title = Bub's Beer
 }
 ```
 
