@@ -14,13 +14,7 @@ Before going further make sure you're familiar with the tool's [UI basics](UI-ba
 
 Select the parts content and click the "Export strings" button:
 
-[[https://github.com/ihsoft/KSPDev_LocalizationTool/blob/master/WikiImages/ExportPartStringsAction.png|alt=Extract part strings screen]]
-[[../blob/master/WikiImages/ExportPartStringsAction.png|alt=Extract part strings screen]]
-[[../raw/master/WikiImages/ExportPartStringsAction.png|alt=Extract part strings screen]]
-[[../../raw/master/WikiImages/ExportPartStringsAction.png|alt=Extract part strings screen]]
-
-![test1](../raw/master/WikiImages/ExportPartStringsAction.png)
-![test3](../../raw/master/WikiImages/ExportPartStringsAction.png)
+![Extract part strings screen](../raw/master/WikiImages/ExportPartStringsAction.png)
 
 The exported config file will be stored in the folder:
 ```
