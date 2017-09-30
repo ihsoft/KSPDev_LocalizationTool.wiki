@@ -24,3 +24,5 @@ The tool's UI by default is activated by the `Alt+F8` key combination. You can c
 ```
 Kerbal Space Program/GameData/KSPDev/LocalizationTool/PluginData/settings.cfg 
 ```
+
+Don't miss the [UI basics](ui-basics) page to learn how to use the tool!
