@@ -51,7 +51,7 @@ PART
 
 The comment to the right of the localized string gives the context. The tool recognizes this format and, when detected, uses the default string from the comment when no localized content was found for the tag. Also, the tool will export the configs following this format.
 
-![Export part configs action](https://i.imgur.com/maJDE1C.png)
+![Export part configs action](../raw/master/WikiImages/ExportPartConfigsAction.png)
 
 The resulted configs will be saved into the folder:
 ```
