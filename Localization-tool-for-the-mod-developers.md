@@ -78,3 +78,9 @@ The tool generates the tag name basing on the part and the field names. The foll
 * The part's description: _description_.
 * The part's manufacturer name: _manufacturer_.
 * The part's tags: _tags_. Be careful modifying this localization. The game won't understand the _tags_ value if it's partially localized. E.g. `tags = tag1 tag2 #myLoctag`.
+
+# Extract strings from the assemblies
+
+The tool can always find and extract the GUI strings for the part events, actions and user visible fields. In case of the assembly is fully supporting the [KSPDev localization concept](https://github.com/ihsoft/KSPDev/wiki/Add-localization-support-with-KSPDev-Utils), _all_ the GUI strings can be extracted.
+
+In order to export these strings, just select the assemblies in the content window. Often, there is a set of parts that are provided by the same mod. In this case it makes sense to select the related parts as well to have all the strings to be stored in the same file (see [Extracting strings from the part configs](#extracting-strings-from-the-part-configs)).
