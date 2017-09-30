@@ -26,6 +26,19 @@ Usually, the parts and the assemblies strings are stored in the same file. So fo
 
 _NOTE_. If there was an existing file with the same name, it will be silently overwritten.
 
+The language settings in the file will match the current game language settings. E.g. if the current game locale is set to `ru`, then the resulted file will have this locale setup:
+```
+Localization
+{
+	ru
+	{
+		// strings....
+	}
+}
+```
+
+When making an initial language file, the default locale is usually expected to be `en-us`. So you may need to adjust the file.
+
 # Make the localized parts
 
 The localized part configs refer the tags instead of the real strings. It's expected that the tags are mentioned in the localization file for the selected game locale. The game introduces an informal format of how the localization tags should be referred. E.g.
