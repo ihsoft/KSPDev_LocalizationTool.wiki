@@ -1,0 +1,23 @@
+When translating a mod, the translator usually face the following problems:
+1. It's not clear where the string is presented. Without understanding the context, the translation may become awkward or even incorrect.
+2. It's hard to understand if the localized string will look nice in the game.
+
+Both of the problems are usually solved via a trial and error approach. However, it make consume a lot of time. The game cannot pick-up the changed `.cfg` file from the disk, so a game start is required even for a small change. The localization tool solves both of the problems!
+
+# Understanding which string is shown where
+
+A properly programmed mod, which follows the [KSPDev localization concept](https://github.com/ihsoft/KSPDev/wiki/Add-localization-support-with-KSPDev-Utils), has already provided a description for every string that needs localziation. However, it may not be enough to figure out the right place in the game GUI. In many cases you may resolve it by using the stock game feature, and request showing the localization tags instead of the real strings:
+
+![Request showing tags](../raw/master/WikiImages/ShowLocalizationTags.png)
+
+However, it doesn't help always. The trick is, many game GUI features do a caching for the strings. You may discover, that in spite of the enabling the right mode, many of the strings are still not updated. Specifically, it affects the part descriptions in the editor:
+
+![Partially updated tag strings](../raw/master/WikiImages/PartiallyUpdatedStrings.png)
+
+The tool can help here via its "update strings" ability. Just press "Update all the parts in the game DB" button once you've changed the game's debug mode, and most of the strings will be updated:
+
+![Partially updated tag strings](../raw/master/WikiImages/UpdateGameDbAction.png)
+
+After it, the part will look like this:
+
+![Partially updated tag strings](../raw/master/WikiImages/AllUpdatedStrings.png)
