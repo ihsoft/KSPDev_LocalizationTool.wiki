@@ -8,7 +8,7 @@ Before going further make sure you're familiar with the tool's [UI basics](UI-ba
 
 # Understanding which string is shown where
 
-A properly programmed mod, which follows the [KSPDev localization concept](https://github.com/ihsoft/KSPDev/wiki/Add-localization-support-with-KSPDev-Utils), has already provided a description for every string that needs localziation. However, it may not be enough to figure out the right place in the game GUI. In many cases you may resolve it by using the stock game feature, and request showing the localization tags instead of the real strings:
+A properly programmed mod, which follows the [KSPDev localization concept](https://github.com/ihsoft/KSPDev/wiki/Add-localization-support-with-KSPDev-Utils), has already provided a description for every string that needs localziation. However, it may not be enough to figure out the right place in the game GUI. In many cases you may resolve it by using the stock game feature, and request showing the localization tags instead of the real strings (the dialog is activaed by `Alt+F12`):
 
 ![Request showing tags](../raw/master/WikiImages/ShowLocalizationTags.png)
 
