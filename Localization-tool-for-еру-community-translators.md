@@ -30,8 +30,8 @@ _Note_, that some strings still can be not updated. Those are cached by the modu
 
 It's very usual that the string is shown in  specific GUI place, where there is not much space to draw the text. A too long string may break the game UI. A too short string may be insufficient to give enough information to the player. To get it fixed you may want to try different versions of the translation, and see it "in place". Normally, you'd need to restart the game on every string update, but the tool allows you avoiding it. Update the strings in the localization file (the `.cfg` one), save it, and ask the tool to do the update. For this, select the localization content:
 
-![Partially updated tag strings](../raw/master/WikiImages/ReloadStringsAction.png)
+![Reload localization strings action](../raw/master/WikiImages/ReloadStringsAction.png)
 
 In the example above only the localization file will be updated. Some assemblies may notice it, but the parts will not notice it. To have them updated either do a full DB update (see above), or select the parts together with the localization resource, and the parts will be updated as well:
 
-![Partially updated tag strings](../raw/master/WikiImages/ReloadStringsActionWithParts.png)
+![Reload strings in the parts](../raw/master/WikiImages/ReloadStringsActionWithParts.png)
