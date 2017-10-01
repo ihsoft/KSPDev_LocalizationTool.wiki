@@ -8,18 +8,18 @@ Before going further make sure you're familiar with the tool's [UI basics](UI-ba
 
 # Understanding which string is shown where
 
-A properly programmed mod, which follows the [KSPDev localization concept](https://github.com/ihsoft/KSPDev/wiki/Add-localization-support-with-KSPDev-Utils), has already provided a description for every string that needs localziation. However, it may not be enough to figure out the right place in the game GUI. In many cases you may resolve it by using the stock game feature, and request showing the localization tags instead of the real strings (the dialog is activaed by `Alt+F12`):
+A properly programmed mod, which follows the [KSPDev localization concept](https://github.com/ihsoft/KSPDev/wiki/Add-localization-support-with-KSPDev-Utils), has already provided a description for every string that needs localziation. However, it may not be enough to figure out the right place in the game GUI. In many cases you may resolve it by using the stock game feature, and request showing the localization tags instead of the real strings (the dialog is activated by `Alt+F12`):
 
 ![Request showing tags](../raw/master/WikiImages/ShowLocalizationTags.png)
 
-However, it doesn't help always. The trick is, many game GUI features do a caching for the strings. You may discover, that in spite of the enabling the right mode, many of the strings are still not updated. Specifically, it affects the part descriptions in the editor:
+However, it doesn't help always. The trick is, many game GUI features do a caching for the strings. You may discover that in spite of enabling the right mode, many of the strings are still not updated. Specifically, it affects the part descriptions in the editor: some strings get updated but many are not.
 
 ![Partially updated tag strings](../raw/master/WikiImages/PartiallyUpdatedStrings.png)
 
-The tool can help here via its "update strings" ability. Just press "Update all the parts in the game DB" button once you've changed the game's debug mode, and most of the strings will be updated:
+The tool can help here via its "update strings" ability. Just press the _"Update all the parts in the game DB"_ button once you've changed the game's debug mode, and most of the strings will be updated:
 
 ![Partially updated tag strings](../raw/master/WikiImages/UpdateGameDbAction.png)
 
-After it, the part will look like this:
+After it's done, the part will look like this:
 
 ![Partially updated tag strings](../raw/master/WikiImages/AllUpdatedStrings.png)
