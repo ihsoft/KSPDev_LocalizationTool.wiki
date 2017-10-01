@@ -13,6 +13,8 @@ Depending on what you are going to do, see the respective chapter:
 * If you’re a mod developer, who adds localization support to a mod which never supported it, you may want reading chapter [Localization tool for the mod developers](wiki/Localization-tool-for-the-mod-developers).
 * If you’re a community translator, who adds a new language to a mod which supports the localization, you may want reading chapter [Localization tool for the community translators](Localization-tool-for-the-community-translators).
 
+If you have questions, suggestions or want to report a problem, please, do it on [the official forum](https://forum.kerbalspaceprogram.com/index.php?/topic/150786-13-kspdev-logconsole-v015-utils-v027-releasebuilder-v21-localizationtool-v10/).
+
 # Installation and usage
 
 To install the mod, get the latest version from the [releases page](../releases). Extract the release archive into the `GameData` folder so that the mod's `dll` is located in path:
