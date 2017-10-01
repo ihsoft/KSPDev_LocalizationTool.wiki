@@ -11,7 +11,7 @@ In short, the tool can do the following:
 
 Depending on what you are going to do, see the respective chapter:
 * If you’re a mod developer, who adds localization support to a mod which never supported it, you may want reading chapter [Localization tool for the mod developers](wiki/Localization-tool-for-the-mod-developers).
-* If you’re a community translator, who adds a new language to a mod which supports the localization, you may want reading chapter Localization tool for community translators.
+* If you’re a community translator, who adds a new language to a mod which supports the localization, you may want reading chapter [Localization tool for the community translators](Localization-tool-for-the-community-translators).
 
 # Installation and usage
 
