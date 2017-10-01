@@ -23,3 +23,5 @@ The tool can help here via its "update strings" ability. Just press the _"Update
 After it's done, the part will look like this:
 
 ![Partially updated tag strings](../raw/master/WikiImages/AllUpdatedStrings.png)
+
+_Note_, that some strings still can be not updated. Those are cached by the modules that don't handle the language changed event. Nothing can be done here, except the game reloading.
