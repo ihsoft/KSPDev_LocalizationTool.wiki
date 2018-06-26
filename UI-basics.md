@@ -2,7 +2,7 @@ By default, the tool's UI is activated by the `Alt+F8` key combination (can be c
 
 ![Main screen](../raw/master/WikiImages/InitialScreen.png)
 
-Most of the functionality is inactive until there is a content to work with. The Localization Tool finds the content by the path prefix within the game's `GameData`. You may search for the content by typing the prefix in the filter input box. You need at least 3 symbols to type to strate the search, and you may type as many symbols as you want up to the fill path to the interested resource. Note, that if you put the folder separator symbol in the prefix, it must be `/` even if you're on Windows.
+Most of the functionality is inactive until there is a content to work with. The Localization Tool finds the content by the path prefix within the game's `GameData`. You may search for the content by typing the prefix in the filter input box. You need at least 3 symbols to type to start the search, and you may type as many symbols as you want up to the fill path to the interested resource. Note, that if you put the folder separator symbol in the prefix, it must be `/` even if you're on Windows.
 
 Once the minimum filter is supplied, and there is a content found, it will be presented in the scroll box:
 
