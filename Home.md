@@ -19,7 +19,7 @@ If you have questions, suggestions or want to report a problem, please, do it on
 
 To install the mod, get the latest version from the [releases page](../releases). Extract the release archive into the `GameData` folder so that the mod's `dll` is located in path:
 ```
-Kerbal Space Program/GameData/KSPDev/LocalizationTool/KSPDev_LocalizationTool.dll 
+Kerbal Space Program/GameData/KSPDev/LocalizationTool/Plugins/KSPDev_LocalizationTool.dll 
 ```
 
 The tool's UI by default is activated by the `Alt+F8` key combination. You can change it via the config file which is located at:
