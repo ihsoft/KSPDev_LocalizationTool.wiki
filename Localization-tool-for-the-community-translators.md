@@ -20,7 +20,7 @@ The tool can help here via its "update strings" ability. Just press the _"Update
 
 ![Partially updated tag strings](../raw/master/WikiImages/UpdateGameDbAction.png)
 
-After it's done, the part will look like this:
+This command updates literally _every part_ in the game, including the associated language files. Depending on the number of the parts and on the game system performance, it may take from several seconds up to several minutes. During the update the game will be hanging, so stay patient. After it's done, the part will look like this:
 
 ![Partially updated tag strings](../raw/master/WikiImages/AllUpdatedStrings.png)
 
